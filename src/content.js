@@ -147,6 +147,16 @@ const R = { es: 'Concepto, dirección de arte, generación con IA y edición', e
 
 export const projects = [
   {
+    slug: 'marshall', video: '720 / 1280', row: 1, ratio: '9 / 16', kind: 'video', year: 2026,
+    title: 'MARSHALL',
+    type: { es: 'Spot spec · Audio', en: 'Spec spot · Audio' },
+    text: {
+      es: 'Llega tarde al trabajo, el tren frena dentro del túnel y las luces parpadean. Se pone los auriculares y el mundo se corta. Spot spec con casting, locaciones de Buenos Aires y producto.',
+      en: 'She is late for work, the train stops inside the tunnel and the lights flicker. She puts on the headphones and the world cuts out. Spec spot with casting, Buenos Aires locations and product.',
+    },
+    roles: R,
+  },
+  {
     slug: 'fuga', video: '720 / 1290', row: 1, ratio: '2 / 3', pos: '50% 88%', kind: 'video', year: 2026, stills: 14,
     title: 'FUGA',
     type: { es: 'Campaña spec · Moda', en: 'Spec campaign · Fashion' },
@@ -253,6 +263,17 @@ export const projects = [
     text: {
       es: 'Gente esperando: un banco, una parada, un pasillo. Retratos del tiempo muerto, esa parte del día que no suele entrar en una campaña.',
       en: 'People waiting: a bank, a bus stop, a corridor. Portraits of dead time, the part of the day campaigns leave out.',
+    },
+    roles: R,
+  },
+  {
+    slug: 'nuvo', video: '720 / 1280', row: 3, ratio: '9 / 16', kind: 'video', year: 2026,
+    title: 'NUVO',
+    client: 'Nuvo',
+    type: { es: 'Cliente · Bebidas', en: 'Client · Beverages' },
+    text: {
+      es: 'Licor espumante rosado. Botella, pétalos y noche de boliche en París, con estética de los 2000. Hecho con IA, con el color ajustado al rosado que aprobó el cliente.',
+      en: 'Pink sparkling liqueur. Bottle, petals and a Paris nightclub night, with 2000s aesthetics. Made with AI, with the colour matched to the pink the client approved.',
     },
     roles: R,
   },

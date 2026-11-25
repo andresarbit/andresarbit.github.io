@@ -19,6 +19,8 @@ LIST=(
 "f1-test|$P/F1 Test/Test01.mp4|1.5,12,17"
 "mercado-libre|$P/Mercado Libre/Meli_Hero_Uru_01.mp4|21.6,9.2,11.6"
 "ugc-crime-life|$R/BoomBit/Crime Life/Exports/Crime Life_UGC_04_01_ok.mp4|4"
+"marshall|$P/Marshall/Exports/Marshall_HD.mp4|0"
+"nuvo|$R/Clientes/Nuvo/Paris Boliche/Exports/1030/NUVO_FINAL_HD.mp4|2"
 )
 for row in "${LIST[@]}"; do
   IFS='|' read -r slug src ss <<< "$row"
