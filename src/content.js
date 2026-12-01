@@ -3,11 +3,11 @@
 
 export const copy = {
   es: {
-    metaTitle: 'Andrés Arbit | Director creativo y AI Artist',
+    metaTitle: 'Andrés Arbit | AI director / AI artist',
     metaDesc: 'Producción audiovisual y campañas con IA. La marca no existe. El sistema sí.',
     nav: { work: 'Trabajo', approach: 'Enfoque', bio: 'Bio', contact: 'Contacto', menu: 'Menú', close: 'Cerrar' },
     hero: {
-      role: 'Director creativo / AI artist',
+      role: 'AI director / AI artist',
       line: 'Producción audiovisual y campañas con IA',
     },
     statement: {
@@ -29,7 +29,7 @@ export const copy = {
     },
     bio: {
       title: 'Bio',
-      p1: 'Soy Andrés Arbit, director creativo y productor audiovisual. Hace más de veinte años que dirijo, produzco y edito comerciales, videoclips y contenido de marca. Entre 2014 y 2019 fui director y socio de Neto Films, con campañas para Argentina, Latinoamérica y el mercado latino de Estados Unidos.',
+      p1: 'Soy Andrés Arbit, AI director y productor audiovisual. Hace más de veinte años que dirijo, produzco y edito comerciales, videoclips y contenido de marca. Entre 2014 y 2019 fui director y socio de Neto Films, con campañas para Argentina, Latinoamérica y el mercado latino de Estados Unidos.',
       p2: 'Ese oficio es el que aplico hoy a la inteligencia artificial: concepto, casting, locaciones, cámara, música y edición, pensados como un solo sistema.',
       servicesTitle: 'Qué hago',
       services: ['Films, spots y trailers', 'Contenido para redes', 'Personajes e influencers virtuales', 'E-commerce y lookbooks'],
@@ -66,11 +66,11 @@ export const copy = {
   },
 
   en: {
-    metaTitle: 'Andrés Arbit | Creative Director and AI Artist',
+    metaTitle: 'Andrés Arbit | AI director / AI artist',
     metaDesc: 'Film and campaigns made with AI. The brand doesn’t exist. The system does.',
     nav: { work: 'Work', approach: 'Approach', bio: 'Bio', contact: 'Contact', menu: 'Menu', close: 'Close' },
     hero: {
-      role: 'Creative director / AI artist',
+      role: 'AI director / AI artist',
       line: 'Film and campaigns made with AI',
     },
     statement: {
@@ -92,7 +92,7 @@ export const copy = {
     },
     bio: {
       title: 'Bio',
-      p1: 'I’m Andrés Arbit, a creative director and film producer. For more than twenty years I have directed, produced and edited commercials, music videos and branded content. From 2014 to 2019 I was director and partner at Neto Films, running campaigns for Argentina, Latin America and the US Latino market.',
+      p1: 'I’m Andrés Arbit, an AI director and film producer. For more than twenty years I have directed, produced and edited commercials, music videos and branded content. From 2014 to 2019 I was director and partner at Neto Films, running campaigns for Argentina, Latin America and the US Latino market.',
       p2: 'That craft is what I now bring to artificial intelligence: concept, casting, locations, camera, music and edit, designed as a single system.',
       servicesTitle: 'What I do',
       services: ['Films, spots and trailers', 'Social content', 'Virtual characters and influencers', 'E-commerce and lookbooks'],
